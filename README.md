@@ -47,10 +47,15 @@
 
 ---
 
+
 ## 🌐 Connect With Me
 
 <a href="https://github.com/tanisha51">
   <img src="https://img.shields.io/badge/GitHub-tanisha51-181717?style=for-the-badge&logo=github" />
+</a>
+
+<a href="https://www.linkedin.com/in/tanisha-priya-101193382/" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
 </a>
 
 ---
