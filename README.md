@@ -1,16 +1,62 @@
-## Hi there 👋
 
-<!--
-**Tanisha51/Tanisha51** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi 👋, I'm Tanisha Priya
 
-Here are some ideas to get you started:
+### 💻 Computer Science Student | Aspiring AI & ML Engineer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Passionate about coding, technology and building creative solutions.
+
+- 🤖 Exploring Artificial Intelligence & Machine Learning.
+- 💻 Learning Python, C, HTML & CSS.
+- 🚀 Interested in developing innovative projects.
+- 📚 Always learning and improving my technical skills.
+- 🎯 Working towards becoming a skilled software developer.
+
+---
+
+## 🛠️ Languages & Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,c,html,css,git,github,vscode" />
+</p>
+
+**Technologies:** Python • C • HTML • CSS • Git • GitHub
+
+---
+
+## 🧠 Areas of Interest
+
+- Artificial Intelligence
+- Machine Learning
+- Problem Solving
+- Software Development
+
+---
+
+## 🚀 Featured Projects
+
+🌱 Currently working towards building my first projects.
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=tanisha51&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tanisha51&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+## 🌐 Connect With Me
+
+<a href="https://github.com/tanisha51">
+  <img src="https://img.shields.io/badge/GitHub-tanisha51-181717?style=for-the-badge&logo=github" />
+</a>
+
+---
+
+<p align="center">
+  <b>✨ Learn • Build • Grow ✨</b>
+  <br/>
+  <i>"Dream big, start small, and keep building."</i>
+</p>
